@@ -1,0 +1,32 @@
+# Python environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Generated files
+output/
+outputs/
+temp/
+
+# Logs
+logs/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
